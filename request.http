@@ -1,0 +1,28 @@
+GET http://localhost:3001/notes
+
+###
+POST http://localhost:3001/notes
+Content-type: application/json
+
+{
+    "title": "Nota nro 2",
+    "content": "Texto de nota nro 2"
+}
+
+###
+DELETE http://localhost:3001/notes/69b608ec93436ef0603f2cb8
+
+###
+GET http://localhost:3001/notes/69b60d96055776c069337607
+
+###
+PUT http://localhost:3001/notes/69b60d96055776c069337607
+Content-Type: application/json
+
+{
+    "title": "Nota nro 2 actualizada",
+    "content": "Texto de nota nro 2 actualizada"
+}
+
+
+###  https://www.youtube.com/watch?v=_bohMRRbYVs
